@@ -1,0 +1,116 @@
+const products = [
+  {
+    id: 7,
+    title: "Pipes, Pipe Fittings & Mechanical Products",
+    category: "Mechanical",
+    items: [
+      "Pipes",
+      "Couplings, adapters, unions, caps and plugs",
+      "Elbows, bends, tees, crosses, side-inlet elbows and wyes",
+      "Reducers, bushings and reducing tees",
+    ],
+  },
+  {
+    id: 8,
+    title: "Valves",
+    category: "Mechanical",
+    items: [
+      "Ball, gate, globe, butterfly, check and plug valves",
+      "Diaphragm, needle, pinch and solenoid valves",
+      "Pressure relief and safety valves",
+      "Foot, float, knife-gate and multi-port valves",
+      "Vacuum relief valves and rupture discs",
+    ],
+  },
+  {
+    id: 9,
+    title: "Flanges & Accessories",
+    category: "Mechanical",
+    items: [
+      "Threaded, socket-weld, slip-on and lap-joint flanges",
+      "Weld-neck, blind, reducing and expander flanges",
+      "Flangeolets, weldoflanges and nippoflanges",
+    ],
+  },
+  {
+    id: 11,
+    title: "Instrumentation & Measurement",
+    category: "Instrumentation",
+    items: [
+      "Instrumentation tubes and tube fittings",
+      "Instrumentation valves",
+      "Flow sensors",
+      "Pressure gauges and transducers",
+      "Thermometers and thermowells",
+    ],
+  },
+  {
+    id: 12,
+    title: "Pressure Regulators",
+    category: "Instrumentation",
+    items: [
+      "Dome-loaded and spring-loaded back-pressure regulators",
+      "Dome-loaded and spring-loaded pressure-reducing regulators",
+      "HF Series high-purity, high-flow gas regulators",
+    ],
+  },
+  {
+    id: 13,
+    title: "Filters",
+    category: "Instrumentation",
+    items: [
+      "Coalescing filters",
+      "Particulate filters",
+      "Ultrahigh-purity gas filters",
+      "Spare parts and accessories",
+    ],
+  },
+  {
+    id: 15,
+    title: "Hoses & Flexible Tubing",
+    category: "Mechanical",
+    items: [
+      "Flexible tubing",
+      "Metal-core hose",
+      "PTFE- and PFA-core hose",
+      "Rubber hose",
+      "Spare parts, fittings and accessories",
+      "Hydraulic hose assembly and tube-bending support, where agreed",
+    ],
+  },
+  {
+    id: 16,
+    title: "Electrical Materials & Equipment",
+    category: "Electrical",
+    items: [
+      "Electrical cables and accessories",
+      "Cable management systems",
+      "Power distribution and protection",
+      "Lighting systems and accessories",
+      "Earthing and lightning protection",
+    ],
+  },
+  {
+    id: 17,
+    title: "Construction & Building Materials",
+    category: "Construction",
+    items: [
+      "Cement, sand, aggregates and concrete blocks",
+      "Steel reinforcement, structural steel and plates",
+      "Plywood and formwork",
+      "Waterproofing and insulation",
+      "Construction chemicals, paints and gypsum",
+      "Fasteners, scaffolding, tools and plumbing materials",
+    ],
+  },
+  {
+    id: 18,
+    title: "Firefighting & Fire Protection Equipment",
+    category: "Fire protection",
+    items: [
+      "Firefighting equipment",
+      "Fire suppression systems and components",
+      "Fire detection and alarm equipment",
+    ],
+  },
+];
